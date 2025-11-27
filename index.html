@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP6 - Red Social (Proyecto)</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Proyecto-like</div>
+    <button id="mobile-menu-btn" class="hamburger" aria-label="Abrir menú">
+      ☰
+    </button>
+    <nav id="main-nav" class="nav">
+      <ul>
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Social ▾</button>
+          <div class="dropdown-content">
+            <a href="social_media.html">Multimedia</a>
+            <a href="social_comentario.html">Comentarios</a>
+            <a href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+        <li><a href="#about">Acerca</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Bienvenid@ a Proyecto-like</h1>
+      <p>Una red social sencilla, responsive, con botones de like en multimedia, comentarios y noticias.</p>
+      <div class="cta-group">
+        <a class="btn" href="social_media.html">Ver Multimedia</a>
+        <a class="btn outline" href="social_comentario.html">Ver Comentarios</a>
+        <a class="btn ghost" href="social_noticias.html">Ver Noticias</a>
+      </div>
+    </section>
+
+    <section id="features" class="cards">
+      <article class="card">
+        <h3>Multimedia</h3>
+        <p>Video, audio e imagen, cada uno con su botón de like.</p>
+        <a class="small-link" href="social_media.html">Ir a multimedia →</a>
+      </article>
+      <article class="card">
+        <h3>Comentarios</h3>
+        <p>Tres secciones con comentarios reales y botones de like.</p>
+        <a class="small-link" href="social_comentario.html">Ir a comentarios →</a>
+      </article>
+      <article class="card">
+        <h3>Noticias</h3>
+        <p>Tres noticias con su propio like para medir interés.</p>
+        <a class="small-link" href="social_noticias.html">Ir a noticias →</a>
+      </article>
+    </section>
+
+    <section id="about" class="about">
+      <h2>Sobre el proyecto</h2>
+      <p>Proyecto de ejemplo para la materia. Incluye menús desplegables adaptados a móviles.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>TP7 - Proyecto-like • Alumna: Magali Gonzalez</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

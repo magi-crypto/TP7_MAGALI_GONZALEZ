@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noticias - Proyecto-like</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Proyecto-like</div>
+    <button id="mobile-menu-btn-4" class="hamburger" aria-label="Abrir menú">☰</button>
+    <nav id="main-nav-4" class="nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Social ▾</button>
+          <div class="dropdown-content">
+            <a href="social_media.html">Multimedia</a>
+            <a href="social_comentario.html">Comentarios</a>
+            <a href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Noticias</h1>
+    <p>Tres noticias con like para medir interés en cada una.</p>
+
+    <section class="news-grid">
+      <article class="news-card">
+        <h3>Tecnología: Nueva app educativa</h3>
+        <p>Se lanza una aplicación para facilitar el aprendizaje de programación en escuelas.</p>
+        <div class="like-row">
+          <button class="like-btn" data-id="news-1">♡</button>
+          <span class="like-count" data-id="news-1-count">0</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <h3>Salud: Tips para dormir mejor</h3>
+        <p>Consejos prácticos para mejorar la higiene del sueño y descansar profundamente.</p>
+        <div class="like-row">
+          <button class="like-btn" data-id="news-2">♡</button>
+          <span class="like-count" data-id="news-2-count">0</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <h3>Cultura: Festival local</h3>
+        <p>El festival cultural anual se celebrará con música, arte y gastronomía regional.</p>
+        <div class="like-row">
+          <button class="like-btn" data-id="news-3">♡</button>
+          <span class="like-count" data-id="news-3-count">0</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>TP7 - Noticias</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

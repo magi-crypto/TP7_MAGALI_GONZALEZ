@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comentarios - Proyecto-like</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Proyecto-like</div>
+    <button id="mobile-menu-btn-3" class="hamburger" aria-label="Abrir menú">☰</button>
+    <nav id="main-nav-3" class="nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Social ▾</button>
+          <div class="dropdown-content">
+            <a href="social_media.html">Multimedia</a>
+            <a href="social_comentario.html">Comentarios</a>
+            <a href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Comentarios</h1>
+    <p>Tres secciones con comentarios. Dale like a cada comentario.</p>
+
+    <section class="comments">
+      <article class="comment-section">
+        <h3>Tema: Música</h3>
+        <div class="comment">
+          <p><strong>Ana:</strong> Me encanta esta canción, la escucho todos los días.</p>
+          <div class="like-row">
+            <button class="like-btn" data-id="com-music-1">♡</button>
+            <span class="like-count" data-id="com-music-1-count">0</span>
+          </div>
+        </div>
+        <div class="comment">
+          <p><strong>Lucas:</strong> La letra es muy profunda.</p>
+          <div class="like-row">
+            <button class="like-btn" data-id="com-music-2">♡</button>
+            <span class="like-count" data-id="com-music-2-count">0</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="comment-section">
+        <h3>Tema: Cine</h3>
+        <div class="comment">
+          <p><strong>María:</strong> La película tiene una fotografía increíble.</p>
+          <div class="like-row">
+            <button class="like-btn" data-id="com-mine-1">♡</button>
+            <span class="like-count" data-id="com-mine-1-count">0</span>
+          </div>
+        </div>
+        <div class="comment">
+          <p><strong>Pablo:</strong> El final me sorprendió mucho.</p>
+          <div class="like-row">
+            <button class="like-btn" data-id="com-mine-2">♡</button>
+            <span class="like-count" data-id="com-mine-2-count">0</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="comment-section">
+        <h3>Tema: Viajes</h3>
+        <div class="comment">
+          <p><strong>Camila:</strong> Quito es una ciudad preciosa para visitar.</p>
+          <div class="like-row">
+            <button class="like-btn" data-id="com-trip-1">♡</button>
+            <span class="like-count" data-id="com-trip-1-count">0</span>
+          </div>
+        </div>
+        <div class="comment">
+          <p><strong>Diego:</strong> Me encanta acampar en la montaña.</p>
+          <div class="like-row">
+            <button class="like-btn" data-id="com-trip-2">♡</button>
+            <span class="like-count" data-id="com-trip-2-count">0</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>TP7 - Comentarios</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

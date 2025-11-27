@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multimedia - Proyecto-like</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Proyecto-like</div>
+    <button id="mobile-menu-btn-2" class="hamburger" aria-label="Abrir menú">☰</button>
+    <nav id="main-nav-2" class="nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Social ▾</button>
+          <div class="dropdown-content">
+            <a href="social_media.html">Multimedia</a>
+            <a href="social_comentario.html">Comentarios</a>
+            <a href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Multimedia</h1>
+    <p>Interacciona con cada elemento y dale like 💜</p>
+
+    <section class="media-grid">
+      <article class="media-item">
+        <h3>Video destacado</h3>
+        <div class="media-box">
+          <video controls width="100%" preload="metadata">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Tu navegador no soporta video.
+          </video>
+        </div>
+        <div class="like-row">
+          <button class="like-btn" data-id="media-video-1" aria-pressed="false">♡</button>
+          <span class="like-count" data-id="media-video-1-count">0</span>
+        </div>
+      </article>
+
+      <article class="media-item">
+        <h3>Imagen bonita</h3>
+        <div class="media-box">
+          <img src="https://picsum.photos/800/450?random=11" alt="Imagen aleatoria" />
+        </div>
+        <div class="like-row">
+          <button class="like-btn" data-id="media-img-1" aria-pressed="false">♡</button>
+          <span class="like-count" data-id="media-img-1-count">0</span>
+        </div>
+      </article>
+
+      <article class="media-item">
+        <h3>Audio relajante</h3>
+        <div class="media-box audio-box">
+          <audio controls>
+            <source src="https://interactive-examples.mdn.mozilla.net/media/examples/t-rex-roar.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio.
+          </audio>
+        </div>
+        <div class="like-row">
+          <button class="like-btn" data-id="media-audio-1" aria-pressed="false">♡</button>
+          <span class="like-count" data-id="media-audio-1-count">0</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>TP7 - Multimedia</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
